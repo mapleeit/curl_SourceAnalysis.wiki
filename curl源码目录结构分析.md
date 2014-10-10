@@ -43,4 +43,4 @@
 由于水平有限，对项目测试以及项目构建不甚了解，所以我们主要针对/src和/lib两个文件进行分析<br/>
 下面一节将详细分析[main函数][1]
 
-[1]: https://github.com/mapleeit/curl_SourceAnalysis/wiki/_new
+[1]: https://github.com/mapleeit/curl_SourceAnalysis/wiki/main函数
