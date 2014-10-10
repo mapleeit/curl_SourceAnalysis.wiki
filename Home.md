@@ -1,5 +1,5 @@
-version：curl 7.38.1
---------------------
+version：curl-7.38.1
+- - -
 * [curl源码目录结构分析][1]
 * [main函数][2]
 * [operate函数][3]
