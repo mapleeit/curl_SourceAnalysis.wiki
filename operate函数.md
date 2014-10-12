@@ -32,7 +32,7 @@ CURLcode operate(struct GlobalConfig *config, int argc, argv_item_t argv[])
     if(res) {
       result = CURLE_OK;
 ```
-> `[parse_args()][1]`将在下一节讲。其功能为：分析参数并将这些解析出的参数含义传到config中，与初始config进行合并（新替换旧，无新则旧不变）
+> [`parse_args()`][1]将在下一节讲。其功能为：分析参数并将这些解析出的参数含义传到config中，与初始config进行合并（新替换旧，无新则旧不变）
 
 ```c
       /* Check if we were asked for the help */
@@ -85,6 +85,6 @@ CURLcode operate(struct GlobalConfig *config, int argc, argv_item_t argv[])
   return result;
 }
 ```
-> `[operate_do()][2]`是真正执行命令的函数
+> [`operate_do()`][2]是真正执行命令的函数
 [1]: https://github.com/mapleeit/curl_SourceAnalysis/wiki/parse_args()
 [2]: https://github.com/mapleeit/curl_SourceAnalysis/wiki/operate_do()
