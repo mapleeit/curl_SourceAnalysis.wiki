@@ -1,4 +1,5 @@
 `operate()`函数在`Tool_operate.c`文件的1778行。我们从这里开始：
+```c
 CURLcode operate(struct GlobalConfig *config, int argc, argv_item_t argv[])
 {
   CURLcode result = CURLE_OK;
@@ -59,3 +60,4 @@ CURLcode operate(struct GlobalConfig *config, int argc, argv_item_t argv[])
 
   return result;
 }
+```
