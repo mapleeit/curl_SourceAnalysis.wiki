@@ -61,4 +61,4 @@ int main(int argc, char *argv[])
 下一节，[operate函数讲解][3]
 [1]: http://zhidao.baidu.com/link?url=yzIOS4oZg3TD7k42PDV_bOfQXRoZSlHTAbI1nTE4Z62BIS0kcDlj9K8desOrt5USU9GnK92ljXAhJcUGDsy-H_
 [2]: http://see.xidian.edu.cn/cpp/html/157.html
-[3]: https://github.com/mapleeit/curl_SourceAnalysis/wiki/operate函数
+[3]: https://github.com/mapleeit/curl_SourceAnalysis/wiki/operate()
